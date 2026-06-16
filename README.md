@@ -2,7 +2,7 @@
 
 ## Overview
 
-A calculator implemented in C that evaluates arithmetic expressions entered as strings.
+A calculator implemented in C that evaluates arithmetic expressions entered as strings and based on operator precedence rule.
 
 ### Supported Features
 
